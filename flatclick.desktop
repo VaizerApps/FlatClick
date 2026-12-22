@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FlatClick
+Comment=Graphical Flatpak manager
+Comment[hu]=Grafikus Flatpak-kezelő
+Exec=flatclick
+Icon=flatclick
+Terminal=false
+Categories=System;Settings;PackageManager;

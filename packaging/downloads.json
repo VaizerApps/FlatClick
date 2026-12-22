@@ -1,0 +1,38 @@
+{
+  "python-base.AppImage": {
+    "url": "https://github.com/niess/python-appimage/releases/download/python3.11/python3.11.17-cp311-cp311-manylinux_2_28_x86_64.AppImage",
+    "sha256": "6288cc66d2a28674ebc0d2da3cf6e34510039ee78cb1e14c6ccc5d1656f8e7a6"
+  },
+  "appimagetool.AppImage": {
+    "url": "https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage",
+    "sha256": "e8c1169c4af66c3184d7ee110713d4be04befe671fa358e2c1591ee840553b03"
+  },
+  "runtime-x86_64": {
+    "url": "https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64",
+    "sha256": "617aa77314d57c8b8e4fae9c3f0b35af7b30d5529cb69e98f64f92510ed98a46"
+  },
+  "libxcb-cursor0_0.1.1-4_amd64.deb": {
+    "url": "https://deb.debian.org/debian/pool/main/x/xcb-util-cursor/libxcb-cursor0_0.1.1-4_amd64.deb",
+    "sha256": "bab731cd0143303f77461dd0a03ad20807bd3d767d5d6af6a11ff99c3b7aeac3"
+  },
+  "libxcb-util1_0.4.0-1+b1_amd64.deb": {
+    "url": "https://deb.debian.org/debian/pool/main/x/xcb-util/libxcb-util1_0.4.0-1+b1_amd64.deb",
+    "sha256": "4c48af51fb2ac1be0490067e7450aeda27bf6c6c395165de02199eee4835336f"
+  },
+  "libxcb-render-util0_0.3.9-1+b1_amd64.deb": {
+    "url": "https://deb.debian.org/debian/pool/main/x/xcb-util-renderutil/libxcb-render-util0_0.3.9-1+b1_amd64.deb",
+    "sha256": "be4b38a63e65c84e2f1322f044d05a9baa677e0f3dc68b742a0a109a3ff40ae9"
+  },
+  "libxcb-image0_0.4.0-1+b3_amd64.deb": {
+    "url": "https://deb.debian.org/debian/pool/main/x/xcb-util-image/libxcb-image0_0.4.0-1+b3_amd64.deb",
+    "sha256": "36a381bb18c9f349a53457c66b3d1825631f3e50c4f6c12326cf05257302172d"
+  },
+  "libxcb-icccm4_0.4.1-1.1_amd64.deb": {
+    "url": "https://deb.debian.org/debian/pool/main/x/xcb-util-wm/libxcb-icccm4_0.4.1-1.1_amd64.deb",
+    "sha256": "f323194cb04cd4e5ae064fafec39db6dcf8a431cbd65a0bc53fa6c359862d8ff"
+  },
+  "libxcb-keysyms1_0.4.0-1+b2_amd64.deb": {
+    "url": "https://deb.debian.org/debian/pool/main/x/xcb-util-keysyms/libxcb-keysyms1_0.4.0-1+b2_amd64.deb",
+    "sha256": "aed1436db9a3e63b10d00c4ed16248b5c82b5dd2963a83a761f406af65eb4b49"
+  }
+}

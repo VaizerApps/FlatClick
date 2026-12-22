@@ -1,0 +1,7 @@
+PantherFlatpak uses Qt and PySide6 6.8.3 under LGPLv3.
+Qt and PySide6 source code and release information:
+https://download.qt.io/official_releases/qt/6.8/6.8.3/submodules/
+https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.8.3
+Qt libraries are dynamically linked and can be replaced in an extracted AppImage.
+Python runtime: https://github.com/niess/python-appimage
+The Debian XCB library copyright files are included in the AppImage licenses directory.

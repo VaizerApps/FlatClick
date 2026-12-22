@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="FlatClick – egyszerű grafikus Flatpak-kezelő Linuxra.">
+<link rel="icon" href="icon.png"><title>FlatClick – Flatpak-kezelő</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101c24;color:#e8f4f6;font:16px/1.6 system-ui,sans-serif}
+a{color:#56e0e2}a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.wrap{width:min(1100px,92%);margin:auto}header{border-bottom:1px solid #29414d;background:#14232c}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:750;color:#fff;text-decoration:none}
+.brand img{width:38px;height:38px;object-fit:contain}.links{display:flex;gap:20px;flex-wrap:wrap}.links a{text-decoration:none;color:#b9d1da}
+.hero{padding:72px 0 52px;background:radial-gradient(ellipse at 75% 15%,#1d454e 0%,transparent 55%)}
+.eyebrow{color:#53d9dc;font-weight:700;letter-spacing:.13em;font-size:12px}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.08;letter-spacing:-.045em;margin:16px 0}
+.lead{font-size:clamp(18px,2.4vw,23px);color:#bdd2da;max-width:680px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+.btn{display:inline-block;padding:11px 22px;border-radius:10px;background:#48d6d9;color:#09262c;text-decoration:none;font-weight:750}
+.secondary{background:#203640;color:#e8f4f6;border:1px solid #36515e}
+.preview{margin-top:42px;border:1px solid #33515f;border-radius:16px;overflow:hidden;background:#162731;box-shadow:0 20px 55px #07111770}
+.bar{background:#20343e;padding:10px 18px;font-size:13px;color:#a8c0ca}
+.mock{display:grid;grid-template-columns:190px 1fr;min-height:250px}
+aside{background:#1b303a;padding:20px;color:#a9c5cf;font-size:14px}
+.active{color:#75eaeb;background:#18545b;padding:7px 10px;border-radius:7px;margin:12px 0}
+.panel{padding:22px}.panel h2{margin:0;font-size:23px}
+.row{display:flex;align-items:center;gap:12px;background:#203641;border:1px solid #304b58;border-radius:9px;padding:10px;margin-top:8px}
+.cube{height:30px;width:30px;border:2px solid #4bd7da;border-radius:7px;display:grid;place-items:center;color:#4bd7da}
+.ok{margin-left:auto;color:#6bdfaf;font-size:13px}.caption{font-size:12px;color:#9eb6c1;padding:0 16px}
+section{padding:30px 0}h2{font-size:30px;line-height:1.2}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+article{background:#192c36;border:1px solid #2b4653;border-radius:13px;padding:20px}
+article h3{margin:0 0 6px;color:#65dfe0}article p{margin:0;color:#bdd2da}
+footer{margin-top:30px;border-top:1px solid #29414d;color:#abc1ca;padding:22px 0;font-size:14px}
+@media(max-width:600px){.hero{padding:40px 0 24px}.mock{grid-template-columns:1fr}aside{display:none}.panel{padding:14px}.links{gap:12px}}
+</style></head><body>
+<header><nav class="wrap"><a class="brand" href="#top"><img src="icon.png" alt="">FlatClick</a>
+<div class="links"><a href="#funkciok">Funkciók</a><a href="#inditas">Indítás</a><a href="https://github.com/VaizerApps/FlatClick">GitHub</a></div></nav></header>
+<main id="top"><div class="hero"><div class="wrap">
+<div class="eyebrow">LINUX · FLATPAK</div>
+<h1>FlatClick</h1><p class="lead">Grafikus Flatpak-kezelő. Telepíts alkalmazást Flathub-linkről, kezeld a telepített programokat, és keresd meg a frissítéseket.</p>
+<div class="actions"><a class="btn" href="https://github.com/VaizerApps/FlatClick/releases/latest">Legfrissebb kiadás</a>
+<a class="btn secondary" href="https://github.com/VaizerApps/FlatClick">Forráskód</a></div>
+<div class="preview"><div class="bar">FlatClick · Flatpak-kezelő</div><div class="mock">
+<aside><strong>FlatClick</strong><div class="active">Áttekintés</div>Böngészés<br>Telepített alkalmazások<br>Frissítések<br>Beállítások</aside>
+<div class="panel"><h2>Telepített alkalmazások</h2>
+<div class="row"><span class="cube">◇</span>GIMP <span class="ok">Telepítve</span></div>
+<div class="row"><span class="cube">◇</span>Firefox <span class="ok">Telepítve</span></div>
+<div class="row"><span class="cube">◇</span>Inkscape <span class="ok">Telepítve</span></div></div></div>
+<p class="caption">A felület szemléltető ábrája.</p></div></div></div>
+<section class="wrap" id="funkciok"><h2>Funkciók</h2><div class="cards">
+<article><h3>Telepítés linkről</h3><p>Másold ki a Flathub alkalmazásoldalának címét, majd illeszd be a FlatClickba.</p></article>
+<article><h3>Alkalmazáskezelés</h3><p>Tekintsd át, indítsd el vagy távolítsd el a telepített alkalmazásokat.</p></article>
+<article><h3>Frissítések</h3><p>Keress frissítéseket, és indítsd őket egyenként vagy egyszerre.</p></article>
+</div></section>
+<section class="wrap" id="inditas"><h2>Indítás</h2>
+<p>Töltsd le a Linux x86_64 AppImage fájlt a kiadások oldaláról, ha elérhető. Engedélyezd a futtatását a fájl tulajdonságainál, majd indítsd el. A gépen működő Flatpak szükséges.</p>
+<a href="https://github.com/VaizerApps/FlatClick/releases">Kiadások és letöltések →</a></section></main>
+<footer><div class="wrap">FlatClick · Készítette Vaizer Ákos · <a href="https://github.com/VaizerApps/FlatClick/issues">Hibajelentés</a></div></footer>
+</body></html>

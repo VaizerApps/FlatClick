@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+if [ -z "${APPDIR:-}" ]; then
+    APPDIR="$(CDPATH= cd -- "$(dirname -- "$(readlink -f -- "$0")")" && pwd)"
+fi
+export FLATCLICK_APPIMAGE=1
+export FLATCLICK_HOST_LD_LIBRARY_PATH="${LD_LIBRARY_PATH:-}"
+export LD_LIBRARY_PATH="$APPDIR/usr/lib/flatclick-xcb${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export SSL_CERT_FILE="$APPDIR/opt/_internal/certs.pem"
+exec "$APPDIR/opt/python3.11/bin/python3.11" "$APPDIR/usr/share/flatclick/flatclick_final.py" "$@"

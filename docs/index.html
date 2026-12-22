@@ -38,8 +38,10 @@ footer{margin-top:30px;border-top:1px solid #29414d;color:#abc1ca;padding:22px 0
 <main id="top"><div class="hero"><div class="wrap">
 <div class="eyebrow">LINUX · FLATPAK</div>
 <h1>FlatClick</h1><p class="lead">Grafikus Flatpak-kezelő. Telepíts alkalmazást Flathub-linkről, kezeld a telepített programokat, és keresd meg a frissítéseket.</p>
-<div class="actions"><a class="btn" href="https://github.com/VaizerApps/FlatClick/releases/latest">Legfrissebb kiadás</a>
-<a class="btn secondary" href="https://github.com/VaizerApps/FlatClick">Forráskód</a></div>
+<div class="actions">
+<a class="btn" id="download" href="https://github.com/VaizerApps/FlatClick/releases/download/v1.0.0/FlatClick-1.0.0-x86_64.AppImage">AppImage letöltése</a>
+<a class="btn secondary" href="https://github.com/VaizerApps/FlatClick">GitHub</a>
+</div>
 <div class="preview"><div class="bar">FlatClick · Flatpak-kezelő</div><div class="mock">
 <aside><strong>FlatClick</strong><div class="active">Áttekintés</div>Böngészés<br>Telepített alkalmazások<br>Frissítések<br>Beállítások</aside>
 <div class="panel"><h2>Telepített alkalmazások</h2>
@@ -56,4 +58,23 @@ footer{margin-top:30px;border-top:1px solid #29414d;color:#abc1ca;padding:22px 0
 <p>Töltsd le a Linux x86_64 AppImage fájlt a kiadások oldaláról, ha elérhető. Engedélyezd a futtatását a fájl tulajdonságainál, majd indítsd el. A gépen működő Flatpak szükséges.</p>
 <a href="https://github.com/VaizerApps/FlatClick/releases">Kiadások és letöltések →</a></section></main>
 <footer><div class="wrap">FlatClick · Készítette Vaizer Ákos · <a href="https://github.com/VaizerApps/FlatClick/issues">Hibajelentés</a></div></footer>
+<script>
+(async () => {
+  try {
+    const response = await fetch(
+      "https://api.github.com/repos/VaizerApps/FlatClick/releases/latest"
+    );
+    if (!response.ok) return;
+    const release = await response.json();
+    const asset = release.assets.find(
+      a => /^FlatClick-.*-x86_64\.AppImage$/i.test(a.name)
+    );
+    if (asset && asset.browser_download_url.startsWith(
+      "https://github.com/VaizerApps/FlatClick/releases/download/"
+    )) {
+      document.getElementById("download").href = asset.browser_download_url;
+    }
+  } catch (_) {}
+})();
+</script>
 </body></html>
